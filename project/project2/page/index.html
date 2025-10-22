@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+   <style>
+    *{
+        margin: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    }
+    .canvas{
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    
+    form{
+        width: 550px;
+        background-image: linear-gradient(red,hwb(62 1% 4%));
+        text-align: center;
+        padding: 20px;
+        border-radius: 20px;
+        color: white;
+        
+    }
+    .circle{
+        width: 100px;
+        height: 100px;
+        background-color: white;
+        border-radius: 50%;
+        margin: auto;
+        margin-top: 30px;
+    }
+    .canvas h1{
+          margin-top: 30px;
+    }
+    .form-input{
+        display: flex;
+        font-size: 20px;
+        padding: 10px;
+        border-bottom: 1px solid white;
+        align-items: center;
+        margin-top: 30px;
+
+    }
+    input{
+        outline: none;
+        border: none;
+        color: #fff;
+        width: 100%;
+        background: transparent;
+        padding: 0 38px;
+        
+       
+    }
+    input::placeholder{
+        color: #fff;
+    }
+    .btn{
+        border: none;
+        font-size: 16px;
+        color: #fff;
+        margin-top: 20px;
+        padding: 15px 40px; 
+        background-color: blueviolet;
+        border-radius: 25px;
+    }
+   </style>
+</head>
+<body>
+    <div class="canvas">
+        <form >
+            <div class="circle"></div>
+             <h1>Log in</h1>
+             <div class="form-input"">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="User Name">
+                 </div >
+                <div class="form-input">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="password">
+             </div> 
+             
+             <button class="btn"> Login</button>
+        </form>
+    </div>
+    
+</body>
+</html>

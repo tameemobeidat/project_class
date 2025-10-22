@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            box-sizing: border-box; /* للحفاظ على احجام العناصر */
+            font-family: sans-serif; /* optinal */
+
+        }
+        header,footer{
+            background-color: chocolate;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        .buttons{
+            display: flex;
+         
+            background-color: gray;
+        
+        }
+        button{
+            padding: 10px 30px;
+            flex-grow: 1;
+            margin: 4px;
+        }
+        .cards{
+            display: flex;
+            padding: 20px;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 50px;
+           margin-bottom: 50px; 
+         
+        }
+        .card
+        {
+            width: 300px;
+            box-shadow: 5px 5px 20px rgb(10, 10, 10);
+            text-align: center;
+            margin: 10px;
+        }
+        .card img{
+            width: 100%;
+            height: 200px;
+        }
+        .card button{
+            width: 90%;
+          
+        }
+        .card p{
+            padding: 10px;
+        }
+        
+        footer{
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .main{
+            flex-grow: 1;
+        }
+        .canvas{
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+
+
+        }
+
+        @media screen and (max-width:600px) {
+            .buttons{
+                flex-direction: column;
+            }
+            
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="canvas">
+    <header>
+        <head>
+             <h2>Power Grid: store or Homepage</h2>
+        </head>
+    </header>
+    <section class="buttons">
+        <button>Home</button>
+        <button>About</button>
+        <button>Services</button>
+        <button>Career</button>
+        <button>Contact Us</button>
+
+    </section>
+    <section class="main">
+        
+        <div class="cards">
+            <div class="card">
+                <img src="../assets/winding-path-9840681_1280.jpg">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum possimus ad quia eaque expedita nulla,
+                     hic quod culpa voluptatibus aspernatur nam commodi temporibus, quis modi dolores aliquid! Repellat, nisi sit!</p>
+                <button>GO Somewhere</button>
+            </div>
+            <div class="card">
+                <img src="../assets/trees-4051288_1280.jpg">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum possimus ad quia eaque expedita nulla,
+                     hic quod culpa voluptatibus aspernatur nam commodi temporibus, quis modi dolores aliquid! Repellat, nisi sit!</p>
+                <button>GO Somewhere</button>
+            </div>
+            <div class="card">
+                <img src="../assets/wood-3163292_1280.jpg">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum possimus ad quia eaque expedita nulla,
+                     hic quod culpa voluptatibus aspernatur nam commodi temporibus, quis modi dolores aliquid! Repellat, nisi sit!</p>
+                <button>GO Somewhere</button>
+            </div>
+        </div>
+    </section>
+    <footer >
+          <h2>Power Grid: store or Homepage</h2>
+    </footer>
+    </div>
+</body>
+</html>
