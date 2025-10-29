@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .main{
+          
+            background-image: url(../asset/photo_2025-10-25_12-46-15.jpg);
+              height: 100vh;
+              width: 100vw;
+              background-repeat: no-repeat;
+              background-size: cover;
+              background-position: center;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+        }
+        .login{
+            width: 350px;  /* ثابت */
+            background-color:rgba(255, 255, 255, 0.454);
+            display: flex;
+            flex-direction: column;
+            padding: 30px;
+            text-align: center;
+        }
+        .login h2{
+            padding: 20px 0;
+
+        }
+        .login input[type="text"],
+        .login input[type="password"] {
+            padding:  15px 5px;
+            margin: 5px 0;
+            border-radius: 5px;
+            background-color:rgba(255, 255, 255, 0.454);
+            border: none;
+            outline: none;
+        }
+          .login input[type="submit"]{
+             padding:  15px 5px;
+            margin: 5px 0;
+            border-radius: 5px;
+            background-color:rgba(50, 91, 32);
+            border: none;
+            outline: none;
+            color: white;
+
+          }
+          .footer{
+            display: flex;
+            justify-content: space-between;
+            font-size: smaller;
+          }
+          .cheack{
+            display: flex;
+            align-items: center;
+          }
+          .footer a{
+            text-decoration: none;
+          }
+
+    </style>
+  
+</head>
+<body>
+    <div class="main">
+        <form class="login">
+            <h2>Account Login</h2>
+            <input type="text" placeholder="User Name">
+            <input type="password" placeholder="Password">
+            <input type="submit" value="LOGIN">
+            <div class="footer">
+                <div class="cheack">
+                <input type="checkbox">
+                <label>remember me</label>
+                </div>
+                <a href="#"> Forget Password?</a>
+               
+
+
+            </div>
+
+
+        </form>
+
+
+
+
+
+
+    </div>
+</body>
+</html>

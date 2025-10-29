@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            margin: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+    .main{
+      width: 100vw;
+      height: 100vh;
+      /* overflow: hidden;    hidden scroll bar  */
+      background-color: rgba(4, 4, 4, 0.278);  /* التركيز على النص مش على الفيديو (طبقة شفافه )*/
+    }
+    .logo{
+        width: 160px;
+    }
+    video{
+        position: absolute;
+        z-index: -1;
+         width: 100vw;
+         height: 100vh;
+         object-fit: cover; 
+    } 
+    header{
+        padding: 20px;
+        display: flex;
+
+        justify-content: space-between;
+        align-items: center;
+    }
+    nav a{
+        margin: 10px;
+        text-decoration: none;
+        text-transform: uppercase;
+        color: white;
+        font-weight: 600;
+        padding: 15px;
+
+    }
+    nav a:hover{
+        background-color: white;
+        color: black;
+        transition: 1.3s;
+    }
+    .element h1{
+        text-align: center;
+        color: white;
+       margin-top: 70px;
+       font-size: 90px;
+       font-weight: 800;
+    }
+    .element button{
+        display: block;
+        text-align: center;
+        color: black;   
+        padding: 15px 60px;  
+        margin: 20px auto; 
+        border-radius: 25px;
+        border: none;
+        font-size: 20px;
+        cursor: pointer;
+        font-weight: 600;
+      
+    }
+     .element button:hover{
+         background-color: rgb(227, 18, 220);
+        color: black;
+        transition: 1.3s;
+     }
+     @media screen  and (max-width:700px){
+        header{
+
+            flex-direction: column;
+        }
+        .element h1{
+            font-size: 40px;
+        }
+        
+     }
+   
+    </style>
+ 
+</head>
+<body>
+    <div class="main">
+        <video src="../asset/WhatsApp Video 2025-10-27 at 11.02.05 AM.mp4" autoplay muted loop></video>
+        <header>
+            
+            <img class="logo" src="../asset/Illustration-of-logo-design-template-on-transparent-background-PNG.png">
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Travel</a>
+                <a href="#">Blogs</a>
+                <a href="#">Support</a>
+            </nav>
+               </header>
+            <div class="element">
+                <h1>EXPLORE THE WORID</h1>
+                <button type="button">EXPLORE</button>
+
+            </div>
+     
+    </div>
+</body>
+</html>
